@@ -11,6 +11,8 @@
 * D、经纬度顺序写反了
 百度坐标是先经度，再纬度，即Point(lng, lat)。谷歌坐标的顺序恰好相反，是(lat, lng)。
 
+[百度地图api帮助文档](http://lbsyun.baidu.com/index.php?title=jspopular/qa)
+
 ***
 
 WGS坐标系是国际通用的一种地心坐标系
