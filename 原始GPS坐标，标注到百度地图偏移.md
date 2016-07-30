@@ -26,3 +26,9 @@ GCJ-02是国内官方采用的一种坐标系
 百度地图api提供了坐标转换的回调js接口。同时也可以自己在后台写坐标转换方法。
 
 [参考文献](http://bbs.lbsyun.baidu.com/forum.php?mod=viewthread&tid=10923)
+
+
+***
+
+LBS应用开发，推荐使用高德地图 
+高德地图有坐标转换的web API接口，而且接口调用次数比百度地图高很多
